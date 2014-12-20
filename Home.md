@@ -1,2 +1,2 @@
-Created as an information hub for personal projects, the wiki will contain snippets and links on plugin development.
+Created as an information hub for personal projects, the wiki contains snippets, links and resources related to plugin development.
 More may be found in open and closed issues, and descriptions and comments on commits. 
