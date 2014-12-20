@@ -2,7 +2,7 @@ Two Plugins is a project to (Parse URLs) create entries by scraping index pages 
 
 Tips and Links for Parse URLs:
 * On caching:
-  * test
+ * test
 
 Resources for Parse URLs:
 * [URL RegEx (MIT)](https://gist.github.com/dperini/729294)
