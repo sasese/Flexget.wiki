@@ -1,4 +1,4 @@
-Two Plugins is a project to (Parse URLs) create entries by scraping index pages provided by standard input plugins, and (Cleanup Input) disassemble entries and reassemble them with higher fidelity by comparing and combining titles, meta info and URLs.
+Two Plugins is a project to [Parse URLs](https://github.com/sasese/Flexget/blob/sasese_development/flexget/plugins/input/parse_urls.py) create entries by scraping index pages provided by standard input plugins, and (Cleanup Input) disassemble entries and reassemble them with higher fidelity by comparing and combining titles, meta info and URLs.
 
 Tips and Links for Parse URLs:
 * On caching:
