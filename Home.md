@@ -1,1 +1,2 @@
-Resources and notes for personal projects.
+Created as an information hub for personal projects, the wiki will contain snippets and links on plugin development.
+More may be found in open and closed issues, and descriptions and comments on commits. 
