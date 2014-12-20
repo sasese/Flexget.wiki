@@ -9,7 +9,7 @@ Tips and Links for Parse URLs:
  2. [Dictionaries and lists](http://www.gossamer-threads.com/lists/python/python/1122653#1122653)
  3. [Mixed types](http://stackoverflow.com/questions/642763/python-intersection-of-two-lists)
  4. [Lists; Speed and preserving order](http://stackoverflow.com/questions/3462143/get-difference-between-two-lists)
- 5. [Python; Collection types](https://docs.python.org/dev/library/collections.html)
+ 5. [Collection types](https://docs.python.org/dev/library/collections.html)
 
 Resources for Parse URLs:
 * [URL RegEx (MIT)](https://gist.github.com/dperini/729294)
