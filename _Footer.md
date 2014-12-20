@@ -1,1 +1,1 @@
-Recent projects: [(Parse URLs)](https://github.com/sasese/Flexget/blob/sasese_development/flexget/plugins/input/parse_urls.py), Cleanup Input.
+Recent projects: [Parse URLs](https://github.com/sasese/Flexget/blob/sasese_development/flexget/plugins/input/parse_urls.py), Cleanup Input.
