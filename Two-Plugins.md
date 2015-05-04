@@ -16,3 +16,4 @@ Resources for Parse URLs:
 * [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 * [FlexGet's HTML input plugin](https://github.com/sasese/Flexget/blob/develop/flexget/plugins/input/html.py)
 * [lxml (BSD, MIT)](http://lxml.de/)
+* [Scrapy](https://scrapy.readthedocs.org/en/latest/intro/overview.html)
